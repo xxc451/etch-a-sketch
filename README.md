@@ -1,1 +1,2 @@
 # etch-a-sketch
+This project is a simple browser-based Etch-a-Sketch built with HTML, CSS, and JavaScript. It features a dynamically generated grid (default 16×16), a hover effect that allows users to draw by moving the mouse across the grid, and a button that regenerates the grid based on user input.
