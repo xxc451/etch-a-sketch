@@ -1,4 +1,5 @@
 const container = document.querySelector(".container");
+const button = document.querySelector("button");
 
 function createGrid(rows) {
     const width = 1000 / rows;
@@ -17,5 +18,15 @@ container.addEventListener("mouseover", e => {
         target.classList.add("hovered");
     }
 });
+
+button.addEventListener("click", () => {
+    const size = parseInt(prompt("Number of squares per side (0-100):"));
+    container.innerHTML = "";
+    if (size && size > 0 && size <= 100) {
+        createGrid(size);
+    } else {
+        createGrid(16);
+    }
+})
 
 createGrid(16);
