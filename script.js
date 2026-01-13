@@ -11,4 +11,11 @@ function createGrid(rows) {
     }
 }
 
+container.addEventListener("mouseover", e => {
+    const target = e.target;
+    if (target.classList.contains("grid-element")) {
+        target.classList.add("hovered");
+    }
+});
+
 createGrid(16);
