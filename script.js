@@ -2,7 +2,7 @@ const container = document.querySelector(".container");
 const button = document.querySelector("button");
 
 function createGrid(rows) {
-    const width = 1000 / rows;
+    const width = Math.floor(1000 / rows);
     const height = width;
     for (let i = 0; i < rows * rows; i++) {
         const square = document.createElement("div");
